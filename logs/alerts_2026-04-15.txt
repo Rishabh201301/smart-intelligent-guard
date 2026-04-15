@@ -1,0 +1,76 @@
+2026-04-15 09:51:32 | In-Store Eating Detected | Confidence: 86%
+2026-04-15 09:51:37 | In-Store Eating Detected | Confidence: 89%
+2026-04-15 09:51:42 | Loitering Detected | Confidence: 89%
+2026-04-15 09:51:42 | In-Store Eating Detected | Confidence: 89%
+2026-04-15 09:51:47 | Loitering Detected | Confidence: 89%
+2026-04-15 09:51:47 | In-Store Eating Detected | Confidence: 59%
+2026-04-15 09:51:52 | Loitering Detected | Confidence: 90%
+2026-04-15 09:51:57 | Loitering Detected | Confidence: 88%
+2026-04-15 09:52:02 | Loitering Detected | Confidence: 88%
+2026-04-15 09:52:03 | In-Store Eating Detected | Confidence: 91%
+2026-04-15 09:52:07 | Loitering Detected | Confidence: 88%
+2026-04-15 09:52:12 | Loitering Detected | Confidence: 88%
+2026-04-15 09:52:17 | Loitering Detected | Confidence: 92%
+2026-04-15 09:52:22 | In-Store Eating Detected | Confidence: 68%
+2026-04-15 09:52:22 | Loitering Detected | Confidence: 89%
+2026-04-15 09:52:27 | In-Store Eating Detected | Confidence: 54%
+2026-04-15 09:52:27 | Loitering Detected | Confidence: 91%
+2026-04-15 09:53:19 | In-Store Eating Detected | Confidence: 73%
+2026-04-15 09:53:24 | In-Store Eating Detected | Confidence: 70%
+2026-04-15 09:53:26 | Loitering Detected | Confidence: 91%
+2026-04-15 09:53:30 | In-Store Eating Detected | Confidence: 80%
+2026-04-15 09:53:31 | Loitering Detected | Confidence: 92%
+2026-04-15 09:53:36 | In-Store Eating Detected | Confidence: 90%
+2026-04-15 09:53:36 | Loitering Detected | Confidence: 93%
+2026-04-15 11:36:36 | In-Store Eating Detected | Confidence: 91%
+2026-04-15 11:36:41 | In-Store Eating Detected | Confidence: 91%
+2026-04-15 11:36:46 | Loitering Detected | Confidence: 91%
+2026-04-15 11:36:48 | In-Store Eating Detected | Confidence: 76%
+2026-04-15 11:36:51 | Loitering Detected | Confidence: 90%
+2026-04-15 11:36:55 | In-Store Eating Detected | Confidence: 56%
+2026-04-15 11:36:56 | Loitering Detected | Confidence: 80%
+2026-04-15 11:37:00 | In-Store Eating Detected | Confidence: 58%
+2026-04-15 07:08:28 | Shoplifting Detected | Confidence: 67%
+2026-04-15 07:08:31 | Shoplifting Detected | Confidence: 48%
+2026-04-15 07:08:34 | Shoplifting Detected | Confidence: 58%
+2026-04-15 07:08:37 | Shoplifting Detected | Confidence: 67%
+2026-04-15 07:08:38 | Loitering Detected | Confidence: 86%
+2026-04-15 07:08:40 | Shoplifting Detected | Confidence: 80%
+2026-04-15 07:08:43 | Loitering Detected | Confidence: 82%
+2026-04-15 07:08:43 | Shoplifting Detected | Confidence: 59%
+2026-04-15 07:08:46 | Shoplifting Detected | Confidence: 56%
+2026-04-15 07:08:48 | Loitering Detected | Confidence: 85%
+2026-04-15 07:08:49 | Shoplifting Detected | Confidence: 73%
+2026-04-15 07:08:52 | Shoplifting Detected | Confidence: 72%
+2026-04-15 07:08:53 | Loitering Detected | Confidence: 90%
+2026-04-15 07:10:00 | Shoplifting Detected | Confidence: 63%
+2026-04-15 07:10:09 | Shoplifting Detected | Confidence: 45%
+2026-04-15 07:10:10 | Loitering Detected | Confidence: 88%
+2026-04-15 07:10:13 | Shoplifting Detected | Confidence: 47%
+2026-04-15 07:10:15 | Loitering Detected | Confidence: 89%
+2026-04-15 07:10:16 | Shoplifting Detected | Confidence: 56%
+2026-04-15 07:22:03 | Shoplifting Detected | Confidence: 51%
+2026-04-15 07:22:06 | Shoplifting Detected | Confidence: 60%
+2026-04-15 07:22:09 | Shoplifting Detected | Confidence: 46%
+2026-04-15 07:22:12 | Shoplifting Detected | Confidence: 62%
+2026-04-15 07:22:12 | Loitering Detected | Confidence: 95%
+2026-04-15 07:22:15 | Shoplifting Detected | Confidence: 85%
+2026-04-15 07:22:17 | Loitering Detected | Confidence: 93%
+2026-04-15 07:22:18 | Shoplifting Detected | Confidence: 52%
+2026-04-15 07:22:21 | Shoplifting Detected | Confidence: 62%
+2026-04-15 07:22:22 | Loitering Detected | Confidence: 95%
+2026-04-15 07:22:24 | Shoplifting Detected | Confidence: 48%
+2026-04-15 07:22:27 | Shoplifting Detected | Confidence: 70%
+2026-04-15 07:22:27 | Loitering Detected | Confidence: 92%
+2026-04-15 07:22:30 | Shoplifting Detected | Confidence: 70%
+2026-04-15 07:22:32 | Loitering Detected | Confidence: 94%
+2026-04-15 07:22:33 | Shoplifting Detected | Confidence: 76%
+2026-04-15 07:22:36 | Shoplifting Detected | Confidence: 68%
+2026-04-15 07:22:36 | In-Store Eating Detected | Confidence: 68%
+2026-04-15 07:22:39 | Shoplifting Detected | Confidence: 65%
+2026-04-15 07:22:42 | Shoplifting Detected | Confidence: 56%
+2026-04-15 07:22:45 | Shoplifting Detected | Confidence: 71%
+2026-04-15 07:22:48 | Shoplifting Detected | Confidence: 69%
+2026-04-15 07:22:52 | Shoplifting Detected | Confidence: 69%
+2026-04-15 07:22:53 | Loitering Detected | Confidence: 90%
+2026-04-15 07:22:55 | Shoplifting Detected | Confidence: 71%
